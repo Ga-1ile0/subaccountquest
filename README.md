@@ -55,26 +55,15 @@ A modern DeFi application built with Next.js that enables users to interact with
    ```
 
 3. **Environment Setup**
-   
+
    Create a `.env` file in the root directory:
    ```env
-   # OnchainKit Configuration
-   NEXT_PUBLIC_ONCHAINKIT_PROJECT_NAME=dammn
-   NEXT_PUBLIC_URL=https://your-domain.com
-   NEXT_PUBLIC_ONCHAINKIT_API_KEY=your_onchainkit_api_key
-   
-   # Farcaster Authentication
-   FARCASTER_HEADER=your_farcaster_header
-   FARCASTER_PAYLOAD=your_farcaster_payload
-   FARCASTER_SIGNATURE=your_farcaster_signature
-   
+
+
    # Paymaster Configuration
    NEXT_PUBLIC_PAYMASTER_PROXY_SERVER_URL=your_paymaster_url
-   
-   # Optional App Metadata
-   NEXT_PUBLIC_APP_ICON=
-   NEXT_PUBLIC_APP_SUBTITLE=
-   NEXT_PUBLIC_APP_DESCRIPTION=
+   # Use incase you get rate limited
+   NEXT_PUBLIC_RPC_URL=your_rpc_url
    ```
 
 4. **Start the development server**
