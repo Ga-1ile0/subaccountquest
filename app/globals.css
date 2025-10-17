@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  --toastify-font-family: inherit;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #525252;
+    --foreground: #ffffff;
+    --toastify-font-family: inherit;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-gatur);
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80%;
+}
